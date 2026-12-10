@@ -1,5 +1,6 @@
 import pandas as pd
 import os
+import sys
 
 def fix_database():
     # We are running from the root 'main_code' directory
@@ -47,18 +48,13 @@ def fix_database():
         print(f"New row count: {len(df)} (Removed {old_count - len(df)} duplicates)")
 
         # SAVE PARQUET
-        df.to_parquet(parquet_path, index=False, compression='snappy')
+        df.to_parquet(parquet_path, index=False, compression='zstd', compression_level=19)
         print("Saved fixed parquet file.")
 
-        # REGENERATE META.JSON
-        # Path: public/data/meta.json
-        meta_path = os.path.join(base_path, "public", "data", "meta.json")
-        print(f"Regenerating meta.json at {meta_path}...")
-        
-        # We use the LAST seen price for the search index
-        meta_df = df.sort_values('date').drop_duplicates('name', keep='last')
-        meta_df = meta_df[['name', 'category', 'unit', 'image', 'price']]
-        meta_df.to_json(meta_path, orient='records')
+        # REGENERATE meta.json and catalog.json across all years
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import catalog
+        catalog.build(os.path.join(base_path, "public", "data"))
 
         print("SUCCESS: Database repair finished.")
         

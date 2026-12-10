@@ -70,6 +70,9 @@ export const useDuckDB = () => {
               const response = await fetch(parquetUrl);
               if (response.ok) {
                 const buffer = await response.arrayBuffer();
+                // The dev server answers a missing year with index.html (200), which
+                // would break every query. Only register real Parquet files ("PAR1").
+                if (new TextDecoder().decode(buffer.slice(0, 4)) !== 'PAR1') return;
                 // We register each file into a virtual path pattern DuckDB can glob
                 // e.g., "years/2023.parquet" or just keep the structure "data/prices/year=2023/data.parquet"
                 // To make the glob easy, let's mirror the structure.

@@ -1,0 +1,1202 @@
+[
+  {
+    "slug": "Diaper",
+    "id": "66d591dd1a7714ddf895a637",
+    "name": "Diapers"
+  },
+  {
+    "slug": "Combo-Delights",
+    "id": "682d716d420c64e6884f6e30",
+    "name": "Combo Delights"
+  },
+  {
+    "slug": "baby-food-and-care",
+    "id": "65ed45e1e429af37f903adfa",
+    "name": "Baby Food & Care"
+  },
+  {
+    "slug": "home-cleaning",
+    "id": "65ed45e0e429af37f903adf5",
+    "name": "Home Cleaning"
+  },
+  {
+    "slug": "toys-and-sports",
+    "id": "65ed45f2e429af37f903aedb",
+    "name": "Toys & Sports"
+  },
+  {
+    "slug": "fashion-and-lifestyle",
+    "id": "65ed45eee429af37f903ae99",
+    "name": "Fashion & Lifestyle"
+  },
+  {
+    "slug": "pet-care",
+    "id": "65ed45e1e429af37f903ae02",
+    "name": "Pet Essentials"
+  },
+  {
+    "slug": "Gadget",
+    "id": "6684075f8c4b6f7aaf96d8c4",
+    "name": "Gadget"
+  },
+  {
+    "slug": "food",
+    "id": "65ed45e0e429af37f903adf0",
+    "name": "Food"
+  },
+  {
+    "slug": "beauty-and-health",
+    "id": "65ed45e9e429af37f903ae5b",
+    "name": "Beauty & Health"
+  },
+  {
+    "slug": "home-and-kitchen",
+    "id": "65ed45ebe429af37f903ae73",
+    "name": "Home & Kitchen"
+  },
+  {
+    "slug": "office-products",
+    "id": "65ed45ece429af37f903ae86",
+    "name": "Stationeries"
+  },
+  {
+    "slug": "soybean-oil",
+    "id": "65ed45e3e429af37f903ae1b",
+    "name": "Soybean Oil"
+  },
+  {
+    "slug": "mustard-oil",
+    "id": "65ed45e4e429af37f903ae1c",
+    "name": "Mustard Oil"
+  },
+  {
+    "slug": "olive-oil",
+    "id": "65ed45e4e429af37f903ae1d",
+    "name": "Olive Oil"
+  },
+  {
+    "slug": "rice-bran-oil",
+    "id": "65ed45e4e429af37f903ae1e",
+    "name": "Rice Bran Oil"
+  },
+  {
+    "slug": "sunflower-oil",
+    "id": "65ed45e4e429af37f903ae1f",
+    "name": "Sunflower Oil"
+  },
+  {
+    "slug": "flavored-oil",
+    "id": "65ed45e4e429af37f903ae20",
+    "name": "Flavored Oil"
+  },
+  {
+    "slug": "oil",
+    "id": "65ed45dfe429af37f903aded",
+    "name": "Oil"
+  },
+  {
+    "slug": "spices",
+    "id": "65ed45e4e429af37f903ae22",
+    "name": "Spices"
+  },
+  {
+    "slug": "salt-and-sugar",
+    "id": "65ed45e4e429af37f903ae23",
+    "name": "Salt & Sugar"
+  },
+  {
+    "slug": "rice",
+    "id": "65ed45e3e429af37f903ae15",
+    "name": "Rice"
+  },
+  {
+    "slug": "daal-or-lentil",
+    "id": "65ed45e3e429af37f903ae18",
+    "name": "Dal or Lentil"
+  },
+  {
+    "slug": "ready-mix",
+    "id": "65ed45e4e429af37f903ae21",
+    "name": "Ready Mix"
+  },
+  {
+    "slug": "meat",
+    "id": "65ed45e2e429af37f903ae0f",
+    "name": "Meat"
+  },
+  {
+    "slug": "fish",
+    "id": "65ed45e2e429af37f903ae0b",
+    "name": "Fish"
+  },
+  {
+    "slug": "eggs",
+    "id": "65ed45e6e429af37f903ae3e",
+    "name": "Eggs"
+  },
+  {
+    "slug": "Frozen",
+    "id": "66d3e6c92d1d5639fbac948c",
+    "name": "Frozen"
+  },
+  {
+    "slug": "ice-cream",
+    "id": "65ed45e7e429af37f903ae46",
+    "name": "Ice Cream"
+  },
+  {
+    "slug": "candy-chocolate",
+    "id": "65ed45e0e429af37f903adf8",
+    "name": "Candy & Chocolate"
+  },
+  {
+    "slug": "baking-needs",
+    "id": "65ed45e0e429af37f903adf9",
+    "name": "Baking Needs"
+  },
+  {
+    "slug": "fruits-and-vegetables",
+    "id": "65ed45e0e429af37f903adf1",
+    "name": "Fruits & Vegetables"
+  },
+  {
+    "slug": "meat-and-fish",
+    "id": "65ed45e0e429af37f903adef",
+    "name": "Meat & Fish"
+  },
+  {
+    "slug": "sauces-and-pickles",
+    "id": "65ed45e0e429af37f903adf3",
+    "name": "Sauces & Pickles"
+  },
+  {
+    "slug": "cooking",
+    "id": "65ed45dfe429af37f903adee",
+    "name": "Cooking"
+  },
+  {
+    "slug": "canned-food",
+    "id": "65ed45e7e429af37f903ae45",
+    "name": "Canned Food"
+  },
+  {
+    "slug": "breakfast",
+    "id": "65ed45e0e429af37f903adf2",
+    "name": "Breakfast"
+  },
+  {
+    "slug": "dairy",
+    "id": "65ed45e0e429af37f903adf4",
+    "name": "Dairy"
+  },
+  {
+    "slug": "beverages",
+    "id": "65ed45e0e429af37f903adf7",
+    "name": "Drinks"
+  },
+  {
+    "slug": "snacks",
+    "id": "65ed45e0e429af37f903adf6",
+    "name": "Snacks"
+  },
+  {
+    "slug": "fresh-vegetables",
+    "id": "65ed45e2e429af37f903ae08",
+    "name": "Fresh Vegetables"
+  },
+  {
+    "slug": "fresh-fruits",
+    "id": "65ed45e2e429af37f903ae07",
+    "name": "Fresh Fruits"
+  },
+  {
+    "slug": "dry-fruits",
+    "id": "65ed45e2e429af37f903ae09",
+    "name": "Dry Fruits"
+  },
+  {
+    "slug": "dry-vegetables",
+    "id": "65ed45e2e429af37f903ae0a",
+    "name": "Dry Vegetables"
+  },
+  {
+    "slug": "cereals",
+    "id": "65ed45e7e429af37f903ae4b",
+    "name": "Cereals"
+  },
+  {
+    "slug": "breads",
+    "id": "65ed45e7e429af37f903ae47",
+    "name": "Breads"
+  },
+  {
+    "slug": "honey",
+    "id": "65ed45e7e429af37f903ae4a",
+    "name": "Honey"
+  },
+  {
+    "slug": "mayonnaise",
+    "id": "65ed45e6e429af37f903ae38",
+    "name": "Mayonnaise"
+  },
+  {
+    "slug": "jam-and-jelly",
+    "id": "65ed45e7e429af37f903ae48",
+    "name": "Jam & Jelly"
+  },
+  {
+    "slug": "dips-and-spreads",
+    "id": "65ed45e7e429af37f903ae49",
+    "name": "Dips & Spreads"
+  },
+  {
+    "slug": "sauces",
+    "id": "65ed45e8e429af37f903ae4d",
+    "name": "Sauces"
+  },
+  {
+    "slug": "pickle-and-condiments",
+    "id": "65ed45e7e429af37f903ae4c",
+    "name": "Pickle & Condiments"
+  },
+  {
+    "slug": "Laban",
+    "id": "66a852b6b553767cca9293d4",
+    "name": "Laban"
+  },
+  {
+    "slug": "Lacchi",
+    "id": "66a852c6b553767cca92b69e",
+    "name": "Lacchi"
+  },
+  {
+    "slug": "powder-milk",
+    "id": "65ed45e7e429af37f903ae41",
+    "name": "Powder Milk"
+  },
+  {
+    "slug": "Yogurt",
+    "id": "66a852a4b553767cca926cb7",
+    "name": "Yogurt"
+  },
+  {
+    "slug": "butter",
+    "id": "65ed45e6e429af37f903ae3c",
+    "name": "Butter"
+  },
+  {
+    "slug": "liquid-and-uht-milk",
+    "id": "65ed45e6e429af37f903ae40",
+    "name": "Liquid & UHT Milk"
+  },
+  {
+    "slug": "sweet",
+    "id": "65ed45e6e429af37f903ae3a",
+    "name": "Sweet"
+  },
+  {
+    "slug": "ghee",
+    "id": "65ed45e6e429af37f903ae3b",
+    "name": "Ghee"
+  },
+  {
+    "slug": "Cheese",
+    "id": "65ed45e6e429af37f903ae3d",
+    "name": "Cheese"
+  },
+  {
+    "slug": "condensed-milk-and-cream",
+    "id": "65ed45e6e429af37f903ae3f",
+    "name": "Condensed Milk & Cream"
+  },
+  {
+    "slug": "dish-cleaner",
+    "id": "65ed45e8e429af37f903ae51",
+    "name": "Dish Cleaner"
+  },
+  {
+    "slug": "laundry",
+    "id": "65ed45e8e429af37f903ae52",
+    "name": "Laundry"
+  },
+  {
+    "slug": "air-fresheners",
+    "id": "65ed45e8e429af37f903ae53",
+    "name": "Air Fresheners"
+  },
+  {
+    "slug": "cleaning-accessories",
+    "id": "65ed45e8e429af37f903ae54",
+    "name": "Cleaning Accessories"
+  },
+  {
+    "slug": "floor-glass-and-wood-cleaners",
+    "id": "65ed45e8e429af37f903ae55",
+    "name": "Floor Glass & Wood Cleaners"
+  },
+  {
+    "slug": "toilet-cleaners",
+    "id": "65ed45e8e429af37f903ae56",
+    "name": "Toilet Cleaners"
+  },
+  {
+    "slug": "pest-control",
+    "id": "65ed45e8e429af37f903ae57",
+    "name": "Pest Control"
+  },
+  {
+    "slug": "trash-supplies",
+    "id": "65ed45e9e429af37f903ae5a",
+    "name": "Trash Supplies"
+  },
+  {
+    "slug": "Pasta",
+    "id": "66a853dce058eb2613a4b782",
+    "name": "Pasta"
+  },
+  {
+    "slug": "Macaroni",
+    "id": "66a853ede058eb2613a4da8b",
+    "name": "Macaroni"
+  },
+  {
+    "slug": "Noodles",
+    "id": "66a853ceb553767cca97ce86",
+    "name": "Noodles"
+  },
+  {
+    "slug": "biscuits",
+    "id": "65ed45e5e429af37f903ae33",
+    "name": "Biscuits"
+  },
+  {
+    "slug": "chips-and-pretzels",
+    "id": "65ed45e6e429af37f903ae36",
+    "name": "Chips & Pretzels"
+  },
+  {
+    "slug": "soup",
+    "id": "65ed45e5e429af37f903ae31",
+    "name": "Soup"
+  },
+  {
+    "slug": "cakes",
+    "id": "65ed45e5e429af37f903ae32",
+    "name": "Cakes"
+  },
+  {
+    "slug": "local-snacks",
+    "id": "65ed45e5e429af37f903ae34",
+    "name": "Local Snacks"
+  },
+  {
+    "slug": "popcorn-and-nuts",
+    "id": "65ed45e6e429af37f903ae35",
+    "name": "Popcorn & Nuts"
+  },
+  {
+    "slug": "dried-fruits",
+    "id": "65ed45e6e429af37f903ae37",
+    "name": "Dried Fruits"
+  },
+  {
+    "slug": "shemai-and-suji",
+    "id": "65ed45e6e429af37f903ae39",
+    "name": "Shemai"
+  },
+  {
+    "slug": "tea",
+    "id": "65ed45e5e429af37f903ae29",
+    "name": "Tea"
+  },
+  {
+    "slug": "soft-drinks",
+    "id": "65ed45e5e429af37f903ae2c",
+    "name": "Soft Drinks"
+  },
+  {
+    "slug": "coffee",
+    "id": "65ed45e5e429af37f903ae2a",
+    "name": "Coffee"
+  },
+  {
+    "slug": "juice",
+    "id": "65ed45e5e429af37f903ae2b",
+    "name": "Juice"
+  },
+  {
+    "slug": "energy-and-malted-drinks",
+    "id": "65ed45e5e429af37f903ae2d",
+    "name": "Energy & Malted Drinks"
+  },
+  {
+    "slug": "syrups-and-powder-drinks",
+    "id": "65ed45e5e429af37f903ae2e",
+    "name": "Syrups & Powder Drinks"
+  },
+  {
+    "slug": "flours",
+    "id": "65ed45e4e429af37f903ae27",
+    "name": "Atta Maida & Suji"
+  },
+  {
+    "slug": "baking-ingredients",
+    "id": "65ed45e4e429af37f903ae26",
+    "name": "Baking Ingredients"
+  },
+  {
+    "slug": "colours-and-flavors",
+    "id": "65ed45e4e429af37f903ae28",
+    "name": "Colours & Flavors"
+  },
+  {
+    "slug": "baby-food",
+    "id": "65ed45e1e429af37f903adff",
+    "name": "Baby Food"
+  },
+  {
+    "slug": "baby-accessories",
+    "id": "65ed45e1e429af37f903adfe",
+    "name": "Baby Accessories"
+  },
+  {
+    "slug": "baby-oral-care",
+    "id": "65ed45e1e429af37f903ae00",
+    "name": "Baby Oral Care"
+  },
+  {
+    "slug": "baby-bath-and-skincare",
+    "id": "65ed45e1e429af37f903adfb",
+    "name": "Baby Bath & Skincare"
+  },
+  {
+    "slug": "baby-wipes",
+    "id": "65ed45e1e429af37f903adfd",
+    "name": "Baby Wipes"
+  },
+  {
+    "slug": "Cat-Litter",
+    "id": "6af2c9583f6c11924cfbc6d7",
+    "name": "Cat Litter"
+  },
+  {
+    "slug": "Pet-Care-3",
+    "id": "6af2cbe7211958919388a6d7",
+    "name": "Pet Care"
+  },
+  {
+    "slug": "cat-food",
+    "id": "65ed45e1e429af37f903ae03",
+    "name": "Cat Food"
+  },
+  {
+    "slug": "dog-food",
+    "id": "65ed45e1e429af37f903ae04",
+    "name": "Dog Food"
+  },
+  {
+    "slug": "pet-accessories",
+    "id": "65ed45e2e429af37f903ae06",
+    "name": "Pet Accessories"
+  },
+  {
+    "slug": "fresh-water-fish",
+    "id": "65ed45e2e429af37f903ae0c",
+    "name": "Fresh Water Fish"
+  },
+  {
+    "slug": "sea-fish",
+    "id": "65ed45e2e429af37f903ae0d",
+    "name": "Sea Fish"
+  },
+  {
+    "slug": "beef",
+    "id": "65ed45e2e429af37f903ae10",
+    "name": "Beef"
+  },
+  {
+    "slug": "mutton",
+    "id": "65ed45e3e429af37f903ae11",
+    "name": "Mutton"
+  },
+  {
+    "slug": "chicken",
+    "id": "65ed45e3e429af37f903ae12",
+    "name": "Chicken"
+  },
+  {
+    "slug": "other-birds",
+    "id": "65ed45e3e429af37f903ae13",
+    "name": "Other Birds"
+  },
+  {
+    "slug": "loose-daal",
+    "id": "65ed45e3e429af37f903ae19",
+    "name": "Loose Daal"
+  },
+  {
+    "slug": "packed-daal",
+    "id": "65ed45e3e429af37f903ae1a",
+    "name": "Packed Daal"
+  },
+  {
+    "slug": "Regular-Spice",
+    "id": "66a85272b553767cca916949",
+    "name": "Regular Spice"
+  },
+  {
+    "slug": "Wholespice",
+    "id": "66a85283e058eb2613a01b40",
+    "name": "Wholespice"
+  },
+  {
+    "slug": "Mixed-Spice",
+    "id": "66a85253b553767cca914474",
+    "name": "Mixed Spice"
+  },
+  {
+    "slug": "salt",
+    "id": "65ed45e4e429af37f903ae24",
+    "name": "Salt"
+  },
+  {
+    "slug": "sugar",
+    "id": "65ed45e4e429af37f903ae25",
+    "name": "Sugar"
+  },
+  {
+    "slug": "Green-Tea-2",
+    "id": "66a854e7b553767cca9b6b8e",
+    "name": "Green Tea"
+  },
+  {
+    "slug": "Black-Tea-2",
+    "id": "66a854f5e058eb2613a8a3f8",
+    "name": "Black Tea"
+  },
+  {
+    "slug": "Flavored-Tea",
+    "id": "66a85505e058eb2613a8c838",
+    "name": "Flavored Tea"
+  },
+  {
+    "slug": "Tea-Others",
+    "id": "66a85513b553767cca9c0ca1",
+    "name": "Others Tea"
+  },
+  {
+    "slug": "Instant-Coffee",
+    "id": "66a8553cb553767cca9ca614",
+    "name": "Instant Coffee"
+  },
+  {
+    "slug": "Coffee-Mate",
+    "id": "66a8554ce058eb2613a9d8e7",
+    "name": "Coffee Mate"
+  },
+  {
+    "slug": "Coffee-Others",
+    "id": "66a85584e058eb2613aae208",
+    "name": "Coffee Others"
+  },
+  {
+    "slug": "Toast-Biscuit",
+    "id": "66a853feb553767cca98cc38",
+    "name": "Toast Biscuit"
+  },
+  {
+    "slug": "Energy-Biscuit",
+    "id": "66a85425b553767cca98eef3",
+    "name": "Energy Biscuit"
+  },
+  {
+    "slug": "Salted",
+    "id": "66a85434b553767cca99120d",
+    "name": "Salted"
+  },
+  {
+    "slug": "Dry-Cake",
+    "id": "66a85442b553767cca9935a2",
+    "name": "Dry-Cake"
+  },
+  {
+    "slug": "Sugar-Free-Biscuits",
+    "id": "66a85474e058eb2613a656f0",
+    "name": "Sugar Free Biscuits"
+  },
+  {
+    "slug": "Milk-Biscuits",
+    "id": "66a85488e058eb2613a683ee",
+    "name": "Milk Biscuits"
+  },
+  {
+    "slug": "Cream-Sandwich-Biscuits",
+    "id": "66a854b6e058eb2613a78f6c",
+    "name": "Cream & Sandwich Biscuits"
+  },
+  {
+    "slug": "Biscuits-Others",
+    "id": "66a854c5b553767cca9ad395",
+    "name": "Biscuits Others"
+  },
+  {
+    "slug": "Low-Fat-Milk-2",
+    "id": "66a8539eb553767cca971a19",
+    "name": "Low Fat Milk"
+  },
+  {
+    "slug": "Milk-Others",
+    "id": "66a853b7b553767cca97a876",
+    "name": "Milk Others"
+  },
+  {
+    "slug": "Full-Cream-Milk",
+    "id": "66a852e2e058eb2613a0b3d5",
+    "name": "Full Cream Milk"
+  },
+  {
+    "slug": "Diabetic-Milk",
+    "id": "66a852f3b553767cca93c416",
+    "name": "Diabetic Milk"
+  },
+  {
+    "slug": "Low-Fat-Milk",
+    "id": "66a85303e058eb2613a0e085",
+    "name": "Low Fat Milk"
+  },
+  {
+    "slug": "Non-Fat-Milk",
+    "id": "66a85313b553767cca9458e5",
+    "name": "Non Fat Milk"
+  },
+  {
+    "slug": "Powder-Milk-Others",
+    "id": "66a8536ab553767cca96caab",
+    "name": "Powder Milk Others"
+  },
+  {
+    "slug": "Canned-Vegetables",
+    "id": "66d3ed862d1d5639fbd67981",
+    "name": "Canned Vegetables"
+  },
+  {
+    "slug": "Canned-Fish",
+    "id": "66d3eddb2d1d5639fbd89528",
+    "name": "Canned Fish"
+  },
+  {
+    "slug": "Canned-Fruits",
+    "id": "66d3edef2d1d5639fbd8dee2",
+    "name": "Canned Fruits"
+  },
+  {
+    "slug": "Canned-Meat-2",
+    "id": "6718a1907b57a6eae9cfb272",
+    "name": "Canned Meat"
+  },
+  {
+    "slug": "dipping-sauce",
+    "id": "65ed45e8e429af37f903ae4e",
+    "name": "Dipping Sauce"
+  },
+  {
+    "slug": "cooking-sauce",
+    "id": "65ed45e8e429af37f903ae4f",
+    "name": "Cooking Sauce"
+  },
+  {
+    "slug": "health-care",
+    "id": "65ed45eae429af37f903ae6b",
+    "name": "Health Care"
+  },
+  {
+    "slug": "personal-care",
+    "id": "65ed45e9e429af37f903ae5c",
+    "name": "Beauty Care"
+  },
+  {
+    "slug": "Shampoo",
+    "id": "66a8563cb553767cca9f5e28",
+    "name": "Shampoo"
+  },
+  {
+    "slug": "Conditioners",
+    "id": "66a85659e058eb2613ac9001",
+    "name": "Conditioners"
+  },
+  {
+    "slug": "bath-and-body",
+    "id": "65ed45e9e429af37f903ae5d",
+    "name": "Body Wash"
+  },
+  {
+    "slug": "cream-and-lotion",
+    "id": "65ed45e9e429af37f903ae5e",
+    "name": "Cream & Lotion"
+  },
+  {
+    "slug": "deodorant",
+    "id": "65ed45e9e429af37f903ae5f",
+    "name": "Deodorant"
+  },
+  {
+    "slug": "hair-care",
+    "id": "65ed45e9e429af37f903ae61",
+    "name": "Hair Care"
+  },
+  {
+    "slug": "oral-care",
+    "id": "65ed45e9e429af37f903ae62",
+    "name": "Oral Care"
+  },
+  {
+    "slug": "feminine-care",
+    "id": "65ed45eae429af37f903ae64",
+    "name": "Feminine Care"
+  },
+  {
+    "slug": "skincare",
+    "id": "65ed45eae429af37f903ae65",
+    "name": "Skincare"
+  },
+  {
+    "slug": "handwash-and-handrub",
+    "id": "65ed45eae429af37f903ae66",
+    "name": "Handwash & Handrub"
+  },
+  {
+    "slug": "tissue-and-wipes",
+    "id": "65ed45eae429af37f903ae67",
+    "name": "Tissue & Wipes"
+  },
+  {
+    "slug": "talcum-powder",
+    "id": "65ed45eae429af37f903ae68",
+    "name": "Talcum Powder"
+  },
+  {
+    "slug": "personal-grooming",
+    "id": "65ed45eae429af37f903ae69",
+    "name": "Personal Grooming"
+  },
+  {
+    "slug": "cosmetics",
+    "id": "65ed45eae429af37f903ae6a",
+    "name": "Cosmetics"
+  },
+  {
+    "slug": "shaving-and-facial-care",
+    "id": "65ed45e9e429af37f903ae63",
+    "name": "Shaving & Facial Care"
+  },
+  {
+    "slug": "Medical-Devices",
+    "id": "668390d1b3480cf5acac36b7",
+    "name": "Medical Devices"
+  },
+  {
+    "slug": "herbal-and-digestive-aids",
+    "id": "65ed45eae429af37f903ae6d",
+    "name": "Herbal & Digestive Aids"
+  },
+  {
+    "slug": "face-masks-and-safety",
+    "id": "65ed45ebe429af37f903ae6f",
+    "name": "Face Masks & Safety"
+  },
+  {
+    "slug": "first-aid-and-antiseptics",
+    "id": "65ed45ebe429af37f903ae70",
+    "name": "First Aid & Antiseptics"
+  },
+  {
+    "slug": "diabetic-sugar",
+    "id": "65ed45ebe429af37f903ae72",
+    "name": "Diabetic Sugar"
+  },
+  {
+    "slug": "Home-Appliance-2",
+    "id": "668e0a5b70414361928a0cff",
+    "name": "Home Appliance"
+  },
+  {
+    "slug": "lights-and-electrical",
+    "id": "65ed45ebe429af37f903ae74",
+    "name": "Electrical & Power Solutions"
+  },
+  {
+    "slug": "tools-and-hardware",
+    "id": "65ed45ebe429af37f903ae75",
+    "name": "Tools & Hardware"
+  },
+  {
+    "slug": "kitchen-accessories",
+    "id": "65ed45ebe429af37f903ae76",
+    "name": "Kitchen Accessories"
+  },
+  {
+    "slug": "kitchen-appliances",
+    "id": "65ed45ebe429af37f903ae77",
+    "name": "Kitchen Essentials"
+  },
+  {
+    "slug": "living-items",
+    "id": "65ed45ece429af37f903ae7f",
+    "name": "Home Accessories"
+  },
+  {
+    "slug": "Portable-Power-Stations",
+    "id": "6b03dac3f176ceca7064baab",
+    "name": "Portable Power Stations"
+  },
+  {
+    "slug": "Blubs",
+    "id": "6b03db4bd504049c5770dc39",
+    "name": "Bulbs & Lighting"
+  },
+  {
+    "slug": "Multiplugs-Extension-Cords",
+    "id": "6b03dbcfd504049c578099ff",
+    "name": "Multiplugs & Extension Cords"
+  },
+  {
+    "slug": "spoons-forks-and-others",
+    "id": "65ed45ebe429af37f903ae78",
+    "name": "Spoons Forks & Others"
+  },
+  {
+    "slug": "crockeries",
+    "id": "65ed45ebe429af37f903ae79",
+    "name": "Dining & Serveware"
+  },
+  {
+    "slug": "storage-and-containers",
+    "id": "65ed45ece429af37f903ae7b",
+    "name": "Storage & Containers"
+  },
+  {
+    "slug": "cookware",
+    "id": "65ed45ece429af37f903ae7c",
+    "name": "Cookware"
+  },
+  {
+    "slug": "stoves-and-others",
+    "id": "65ed45ece429af37f903ae7d",
+    "name": "Stoves & Others"
+  },
+  {
+    "slug": "blanket-and-comforter",
+    "id": "65ed45ece429af37f903ae80",
+    "name": "Blanket & Comforter"
+  },
+  {
+    "slug": "pillow-and-cushion",
+    "id": "65ed45ece429af37f903ae81",
+    "name": "Pillow & Cushion"
+  },
+  {
+    "slug": "bedding",
+    "id": "65ed45ece429af37f903ae82",
+    "name": "Bedding"
+  },
+  {
+    "slug": "bed-room-essentials",
+    "id": "65ed45ece429af37f903ae83",
+    "name": "Bedroom Essentials"
+  },
+  {
+    "slug": "towels",
+    "id": "65ed45ece429af37f903ae84",
+    "name": "Towels"
+  },
+  {
+    "slug": "batteries",
+    "id": "65ed45ede429af37f903ae87",
+    "name": "Batteries"
+  },
+  {
+    "slug": "writing-and-drawing",
+    "id": "65ed45ede429af37f903ae88",
+    "name": "Writing & Drawing"
+  },
+  {
+    "slug": "Educational-Science-Kits",
+    "id": "68316f0c5125a09bd7bed00c",
+    "name": "Educational Science Kits"
+  },
+  {
+    "slug": "drawing-books",
+    "id": "65ed45ede429af37f903ae8a",
+    "name": "Coloring Books"
+  },
+  {
+    "slug": "colours",
+    "id": "65ed45ede429af37f903ae8b",
+    "name": "Colours"
+  },
+  {
+    "slug": "pencils",
+    "id": "65ed45ede429af37f903ae8d",
+    "name": "Pencils"
+  },
+  {
+    "slug": "glue-and-tapes",
+    "id": "65ed45ede429af37f903ae91",
+    "name": "Glue & Tapes"
+  },
+  {
+    "slug": "files-and-folders",
+    "id": "65ed45ede429af37f903ae92",
+    "name": "Files & Folders"
+  },
+  {
+    "slug": "hardware",
+    "id": "65ed45eee429af37f903ae93",
+    "name": "Hardware"
+  },
+  {
+    "slug": "envelopes-and-stickers",
+    "id": "65ed45eee429af37f903ae94",
+    "name": "Envelopes & Stickers"
+  },
+  {
+    "slug": "cutting",
+    "id": "65ed45eee429af37f903ae95",
+    "name": "Cutting"
+  },
+  {
+    "slug": "Pencil-Box",
+    "id": "668e2f3f9d29c9123ac68d70",
+    "name": "Pencil Box"
+  },
+  {
+    "slug": "paper",
+    "id": "65ed45eee429af37f903ae97",
+    "name": "Paper"
+  },
+  {
+    "slug": "toner-and-ink",
+    "id": "65ed45eee429af37f903ae98",
+    "name": "Toner & Ink"
+  },
+  {
+    "slug": "women",
+    "id": "65ed45eee429af37f903ae9a",
+    "name": "Women"
+  },
+  {
+    "slug": "men",
+    "id": "65ed45efe429af37f903aea6",
+    "name": "Men"
+  },
+  {
+    "slug": "topwear-2",
+    "id": "65ed67a3e30f25b233e664eb",
+    "name": "Topwear"
+  },
+  {
+    "slug": "Bottomwear-2",
+    "id": "65ed6afc452e887cd78ecd16",
+    "name": "Bottomwear"
+  },
+  {
+    "slug": "lungi",
+    "id": "65ed45f0e429af37f903aeb4",
+    "name": "Lungi"
+  },
+  {
+    "slug": "bottomwear",
+    "id": "65ed45efe429af37f903aea0",
+    "name": "Bottomwear"
+  },
+  {
+    "slug": "briefs-and-boxers",
+    "id": "65ed45f0e429af37f903aeb6",
+    "name": "Briefs & Boxers"
+  },
+  {
+    "slug": "vests",
+    "id": "65ed45f0e429af37f903aeb7",
+    "name": "Vests"
+  },
+  {
+    "slug": "wallets",
+    "id": "65ed45f1e429af37f903aebe",
+    "name": "Wallets"
+  },
+  {
+    "slug": "belts",
+    "id": "65ed45f1e429af37f903aebf",
+    "name": "Belts"
+  },
+  {
+    "slug": "watches",
+    "id": "65ed45f1e429af37f903aec0",
+    "name": "Watches"
+  },
+  {
+    "slug": "card-holders",
+    "id": "65ed45f1e429af37f903aec1",
+    "name": "Card Holders"
+  },
+  {
+    "slug": "cigarrete-box",
+    "id": "65ed45f1e429af37f903aec2",
+    "name": "Cigarrete Box"
+  },
+  {
+    "slug": "boys-clothing",
+    "id": "65ed45f1e429af37f903aec4",
+    "name": "Boys Clothing"
+  },
+  {
+    "slug": "girls-clothing",
+    "id": "65ed45f2e429af37f903aece",
+    "name": "Girls Clothing"
+  },
+  {
+    "slug": "fatua",
+    "id": "65ed45f1e429af37f903aec9",
+    "name": "Fatua"
+  },
+  {
+    "slug": "trousers",
+    "id": "65ed45f1e429af37f903aecb",
+    "name": "Trousers"
+  },
+  {
+    "slug": "clothing-sets-2",
+    "id": "65ed6ec8983d895b69fb406b",
+    "name": "Clothing Sets"
+  },
+  {
+    "slug": "dresses",
+    "id": "65ed45f2e429af37f903aecf",
+    "name": "Dresses"
+  },
+  {
+    "slug": "tops",
+    "id": "65ed45f2e429af37f903aed0",
+    "name": "Tops"
+  },
+  {
+    "slug": "clothing-sets",
+    "id": "65ed45f2e429af37f903aecc",
+    "name": "Clothing Sets"
+  },
+  {
+    "slug": "umbrella",
+    "id": "65ed45f2e429af37f903aed9",
+    "name": "Umbrella"
+  },
+  {
+    "slug": "luggages-and-trolleys",
+    "id": "65ed45f2e429af37f903aeda",
+    "name": "Luggages & Trolleys"
+  },
+  {
+    "slug": "toys-items",
+    "id": "65ed45f2e429af37f903aedc",
+    "name": "Toys Items"
+  },
+  {
+    "slug": "gaming",
+    "id": "65ed45f3e429af37f903aee0",
+    "name": "Gaming"
+  },
+  {
+    "slug": "cycling",
+    "id": "65ed45f3e429af37f903aee1",
+    "name": "Cycling"
+  },
+  {
+    "slug": "kurtis-tunics-and-tops",
+    "id": "65ed45eee429af37f903ae9c",
+    "name": "Kurtis Tunics & Tops"
+  },
+  {
+    "slug": "skirts-and-palazzos",
+    "id": "65ed45efe429af37f903aea1",
+    "name": "Skirts & Palazzos"
+  },
+  {
+    "slug": "loafers",
+    "id": "65ed45f0e429af37f903aeba",
+    "name": "Loafers"
+  },
+  {
+    "slug": "mens-shoes",
+    "id": "65ed45f0e429af37f903aebb",
+    "name": "Men's Shoes"
+  },
+  {
+    "slug": "socks",
+    "id": "65ed45f0e429af37f903aebc",
+    "name": "Socks"
+  },
+  {
+    "slug": "Fan",
+    "id": "66ab21a82b45da45d408b68b",
+    "name": "Fan"
+  },
+  {
+    "slug": "Iron",
+    "id": "66ab21ce161b6778f680efe5",
+    "name": "Iron"
+  },
+  {
+    "slug": "drinking-water",
+    "id": "65ed45e5e429af37f903ae2f",
+    "name": "Drinking Water"
+  },
+  {
+    "slug": "Paratha",
+    "id": "66a85599b553767cca9e30bb",
+    "name": "Paratha & Roti"
+  },
+  {
+    "slug": "Singara",
+    "id": "66a855f3b553767cca9edc91",
+    "name": "Singara"
+  },
+  {
+    "slug": "Nuggets",
+    "id": "66a85606b553767cca9f11dc",
+    "name": "Nuggets"
+  },
+  {
+    "slug": "Sausage",
+    "id": "66a8561ce058eb2613ac6bb8",
+    "name": "Sausage"
+  },
+  {
+    "slug": "French-Fries",
+    "id": "66a8562ab553767cca9f3aa2",
+    "name": "French Fries"
+  },
+  {
+    "slug": "Samosa",
+    "id": "66d3e718d02eafd6b351f077",
+    "name": "Samosa"
+  },
+  {
+    "slug": "Frozen-Snacks-Others",
+    "id": "66b1d043c2302149d1e856c2",
+    "name": "Frozen Snacks Others"
+  },
+  {
+    "slug": "loose-rice",
+    "id": "65ed45e3e429af37f903ae16",
+    "name": "Loose Rice"
+  },
+  {
+    "slug": "packed-rice",
+    "id": "65ed45e3e429af37f903ae17",
+    "name": "Packed Rice"
+  },
+  {
+    "slug": "baby-diapers",
+    "id": "65ed45e1e429af37f903adfc",
+    "name": "Baby Diapers"
+  }
+]

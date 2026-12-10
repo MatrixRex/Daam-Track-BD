@@ -1,14 +1,14 @@
 # Daam Track BD — Agent Guide
 
 ## Project
-Bangladesh commodity price tracker. React + Vite + DuckDB WASM frontend, Python Playwright scraper.
+Bangladesh commodity price tracker. React + Vite + DuckDB WASM frontend, Python scraper (Chaldal + Shwapno).
 
 ## Commands (from root)
 - `pnpm dev` — start dev server (auto-selects available port)
 - `pnpm build` — production build (outputs `dist/`)
 - `pnpm lint` — ESLint (only check; no typecheck in this repo)
 - `pnpm preview` — preview production build (auto-selects available port)
-- `pnpm scrape` — run scraper locally into `public/` (Chaldal catalog API)
+- `pnpm scrape` — run scraper locally into `public/` (both stores; `--sources chaldal,shwapno` to pick)
 - `pnpm scrape:push` — scrape locally and push directly to remote `database` branch
 - `python generate_fake_data.py` — populate `public/data/` with 10yr synthetic data (needed before `pnpm dev` to see charts)
 
@@ -21,19 +21,31 @@ Bangladesh commodity price tracker. React + Vite + DuckDB WASM frontend, Python 
 
 ## Data format
 - Prices: Parquet files partitioned by year at `data/prices/year=YYYY/data.parquet`
-- Item index: `data/meta.json` — array of `{name, category, unit, image, price}`
+- Parquet columns are fixed: `date, name, price, unit, category, image` (released frontends read them; don't add or retype)
+- Series index: `data/meta.json` — array of `{name, category, unit, image, price}`, one per series
+- Product index: `data/catalog.json` — product → size variants → one series per store; the app falls back to `meta.json` without it
+- `data/source_status.json` — last attempt/success per store
+- `data/sources/shwapno_registry.json` — fixes each Shwapno SKU's series name, so renames don't split history
+- `data/match_candidates.json` — near-matches across stores that were not merged, for review
 - Images: served from `database` branch at `images/{hash}.webp`
 - DuckDB WASM loads all years in parallel on app init, registers as `prices/year_YYYY.parquet`
 
 ## Scraper (`scraper/`)
 ```bash
 pip install -r requirements.txt
-playwright install chromium
-python fetch_categories.py   # discover categories → categories.json
-python main.py               # scrape prices
+python main.py                        # scrape both stores and rebuild the catalog
+python catalog.py --data-dir ../public/data   # rebuild meta.json + catalog.json only
+python matching/selftest.py           # size parser / matching checks
+python fetch_categories.py            # refresh Chaldal categories.json
+python fetch_shwapno_categories.py    # refresh shwapno_categories.json
 ```
-- Site-specific (Chaldal.com); `fetch_categories.py` needs updating if target changes
-- GitHub Action runs daily at midnight Dhaka time (18:00 UTC)
+- Each store lives in `sources/`; one failing doesn't block the others. The run fails only if all fail, and then writes nothing
+- Shwapno uses the site's JSON feed at ~1 request/second, no cookies (a full run takes ~12 minutes). `shwapno_category_map.json` maps its categories onto Chaldal's
+- Only exact matches (same words after normalizing, same size, same packaging) merge across stores. Promo packs and approximate weights never merge
+- Fix matches in `matching/overrides.json` (entries are series names): `merge_variants` / `merge_products` / `never_merge` are lists of name lists, `split` is a list of names; `synonyms`, `noise` and `packaging` tune matching
+- A store is "stale" after 14 days without any price change or 3 days without a successful scrape
+- When stores differ on a date, the chart shows the cheaper non-stale price
+- GitHub Action runs daily (2:30 PM Dhaka, 11 PM fallback)
 
 ## Conventions
 - No TypeScript — plain JSX only
@@ -44,7 +56,7 @@ python main.py               # scrape prices
 - Deploy: push tag `v*` → GitHub Pages (CNAME: `daam.pro.bd`)
 
 ## Gotchas
-- `meta.json` is the search index source of truth for item lookup
+- `catalog.json` is the search index; `meta.json` and it are derived — rebuild with `scraper/catalog.py`, never edit by hand
 - `public/` is gitignored on `main` (local test data only); scraped data lives on the `database` branch in CI
 - Remove `public/data/` before regenerating if the data schema changes
 - `useDuckDB` hook is a singleton — initializes once per page load; data source change triggers reload

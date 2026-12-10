@@ -6,6 +6,7 @@ import ItemHoverCard from './ItemHoverCard';
 import { useLanguage } from '../context/LanguageContext.jsx';
 import ItemDetailModal from './ItemDetailModal';
 import ProductImage from './ProductImage';
+import { STORE_LABELS } from '../utils/catalog';
 
 const CATEGORY_ALIASES = {
     food: [
@@ -156,7 +157,8 @@ export default function SearchBar({
                 .filter(([, categories]) => categories.includes(categoryLower))
                 .map(([aliasName]) => aliasName);
             const aliasString = aliases.length > 0 ? ' ' + aliases.join(' ') : '';
-            return `${item.name} ${item.category}${aliasString}`;
+            const sizes = (item.variantLabels || []).join(' ');
+            return `${item.productName || ''} ${item.name} ${sizes} ${item.category}${aliasString}`;
         });
     }, [items]);
 
@@ -211,7 +213,7 @@ export default function SearchBar({
             ]);
 
             const scoredItems = matchedItems.map(item => {
-                const nameLower = item.name.toLowerCase();
+                const nameLower = (item.productName || item.name).toLowerCase();
                 const nameWords = nameLower.split(/[^a-z0-9]+/i).filter(Boolean);
                 const nameWordsNorm = nameWords.map(normalizeWord);
                 
@@ -444,7 +446,7 @@ export default function SearchBar({
                         style={{ height: dropdownHeight ? `${dropdownHeight}px` : '0px' }}
                     >
                         <div ref={innerRef}>
-                            <ul className="max-h-[60dvh] overflow-y-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5 px-2 py-3 sm:p-3">
+                            <ul className="max-h-[60dvh] overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-2.5 px-2 py-3 sm:p-3">
                             {results.map((item, index) => {
                                 const isSelected = selectedItems.some(i => i.name === item.name);
                                 const itemColor = itemStats[item.name]?.color?.stroke || itemStats[item.name]?.color;
@@ -498,16 +500,29 @@ export default function SearchBar({
 
                                         {/* Text Info */}
                                         <div className="flex-1 min-w-0">
-                                            <h4 className="text-xs sm:text-sm font-semibold text-foreground truncate group-hover:text-primary">
-                                                {tProduct(item.name)}
+                                            <h4 className="text-xs sm:text-sm font-semibold text-foreground line-clamp-2 group-hover:text-primary">
+                                                {tProduct(item.productName || item.name)}
                                             </h4>
-                                            <div className="flex items-center gap-1.5 mt-0.5">
-                                                <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-medium bg-background text-muted-foreground">
+                                            <div className="flex items-center gap-1.5 mt-0.5 min-w-0">
+                                                <span className="px-1.5 py-0.5 rounded text-[10px] font-medium bg-background text-muted-foreground truncate">
                                                     {tCategory(item.category)}
                                                 </span>
                                                 <span className="text-[10px] text-muted-foreground">•</span>
-                                                <span className="text-[10px] text-muted-foreground">{tUnit(item.unit)}</span>
+                                                <span className="text-[10px] text-muted-foreground whitespace-nowrap">
+                                                    {item.variantCount > 1
+                                                        ? t('sizesCount', { count: formatPrice(item.variantCount) })
+                                                        : tUnit(item.unit)}
+                                                </span>
                                             </div>
+                                            {item.storeNames?.length > 0 && (
+                                                <div className="flex items-center gap-1 mt-1">
+                                                    {item.storeNames.map(store => (
+                                                        <span key={store} className="px-1 rounded border border-border/60 text-[9px] font-medium text-muted-foreground">
+                                                            {STORE_LABELS[store] || store}
+                                                        </span>
+                                                    ))}
+                                                </div>
+                                            )}
                                         </div>
 
                                         {/* Price & Arrow/Check */}

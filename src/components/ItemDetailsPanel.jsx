@@ -3,10 +3,12 @@ import { getNormalizedPrice, getTargetUnitLabel, parseUnit } from '../utils/quan
 import { TrendingUp, TrendingDown, Minus, Info, Maximize2 } from 'lucide-react';
 import clsx from 'clsx';
 import ProductImage from './ProductImage';
+import SizeSelect from './SizeSelect';
+import { STORE_LABELS } from '../utils/catalog';
 import { useLanguage } from '../context/LanguageContext.jsx';
 
-export default function ItemDetailsPanel({ item, stats, normTargets }) {
-  const { t, tProduct, tCategory, tUnit, formatPrice } = useLanguage();
+export default function ItemDetailsPanel({ item, stats, normTargets, sources, onChangeVariant }) {
+  const { t, tProduct, tCategory, tUnit, formatPrice, translateDate } = useLanguage();
 
   if (!item) {
     return (
@@ -38,6 +40,12 @@ export default function ItemDetailsPanel({ item, stats, normTargets }) {
     ? Math.round(getNormalizedPrice(change, item.unit, normTargets))
     : change;
 
+  // Per-store prices need the catalog; the meta.json fallback has no dates
+  const storePrices = (item.series || []).filter(s => s.lastDate);
+  const formatDay = (date) => translateDate(
+    new Date(date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+  );
+
   return (
     <div key={`${item.name}-${normTargets?.enabled ? 'norm' : 'raw'}`} className="flex flex-col bg-muted border border-border rounded-2xl shadow-xl overflow-hidden flex-1 min-h-0 motion-preset-blur-right motion-duration-300">
       <div className="flex-1 overflow-y-auto custom-scrollbar p-6">
@@ -68,6 +76,12 @@ export default function ItemDetailsPanel({ item, stats, normTargets }) {
             <Maximize2 size={12} />
             {t('baseUnit')}: {tUnit(item.unit)}
           </div>
+          {item.variants?.length > 1 && (
+            <label className="mt-3 flex flex-col gap-1">
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">{t('size')}</span>
+              <SizeSelect item={item} onChange={onChangeVariant} showPrices className="w-full text-sm font-medium p-2" />
+            </label>
+          )}
         </div>
 
         {/* Pricing Dashboard */}
@@ -108,6 +122,39 @@ export default function ItemDetailsPanel({ item, stats, normTargets }) {
             <span className="text-lg font-semibold text-foreground">৳{formatPrice(normTargets?.enabled ? Math.round(getNormalizedPrice(stats?.max ?? item.price, item.unit, normTargets)) : (stats?.max ?? item.price))}</span>
           </div>
         </div>
+
+        {storePrices.length > 0 && (
+          <div>
+            <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground mb-2 block">{t('stores')}</span>
+            <ul className="flex flex-col gap-2">
+              {storePrices.map(s => (
+                <li key={s.name} className="flex items-center justify-between gap-3 p-3 bg-accent rounded-xl border border-border/20">
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-2">
+                      <span className="text-sm font-semibold text-foreground">{sources?.[s.source]?.label || STORE_LABELS[s.source] || s.source}</span>
+                      {s.stale && (
+                        <span className="px-1.5 py-0.5 rounded text-[9px] font-semibold uppercase bg-amber-500/15 text-amber-600 dark:text-amber-400">
+                          {t('stale')}
+                        </span>
+                      )}
+                    </div>
+                    <span className="text-[10px] text-muted-foreground">
+                      {t('lastUpdated')}: {formatDay(
+                        // A stale store may still be scraped daily; show when its prices last moved
+                        sources?.[s.source]?.staleSince && sources[s.source].lastPriceChange < s.lastDate
+                          ? sources[s.source].lastPriceChange
+                          : s.lastDate
+                      )}
+                    </span>
+                  </div>
+                  <span className="text-sm font-bold text-foreground shrink-0">
+                    ৳{formatPrice(normTargets?.enabled ? Math.round(getNormalizedPrice(s.price, item.unit, normTargets)) : s.price)}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
       </div>
 

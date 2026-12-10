@@ -7,6 +7,7 @@ import Tooltip from './Tooltip';
 import ExcelJS from 'exceljs';
 import { toast } from 'sonner';
 import { getNormalizedPrice, getTargetUnitLabel, parseUnit } from '../utils/quantityUtils';
+import { mergeSeriesRows } from '../utils/catalog';
 import { useLanguage } from '../context/LanguageContext.jsx';
 
 // Hook to detect dark mode
@@ -43,8 +44,8 @@ const getTodayDate = () => formatDateForInput(new Date());
 
 // Get default date range (last 90 days)
 const getDefaultDateRange = () => {
+    // Up to today: a newly added product may only have today's price
     const end = new Date();
-    end.setDate(end.getDate() - 1);
     const start = new Date('2025-11-30');
     return {
         start: formatDateForInput(start),
@@ -88,7 +89,7 @@ const DateInput = ({ value, onChange, label, min, max }) => {
     );
 };
 
-const PriceChartECharts = React.forwardRef(({ items = [], colors = [], hoveredItem, setHoveredItem, onStatsUpdate, normTargets, selectedDate, onDateSelect, onSelectedDateDataChange, onDateRangeChange }, ref) => {
+const PriceChartECharts = React.forwardRef(({ items = [], sources, colors = [], hoveredItem, setHoveredItem, onStatsUpdate, normTargets, selectedDate, onDateSelect, onSelectedDateDataChange, onDateRangeChange }, ref) => {
     const { runQuery, loading: engineLoading } = useDuckDB();
     const { language, t, tProduct, tUnit, formatPrice, translateDate } = useLanguage();
     const echartsRef = useRef(null);
@@ -678,21 +679,24 @@ const PriceChartECharts = React.forwardRef(({ items = [], colors = [], hoveredIt
         if (dataCache.current.has(item.name)) {
             return dataCache.current.get(item.name);
         }
+        // A variant may be sold by several stores, each with its own price series
+        const series = item.series ?? [{ name: item.name }];
+        const names = series.map(s => `'${s.name.replace(/'/g, "''")}'`).join(', ');
         const result = await runQuery(`
-      SELECT date, price 
+      SELECT date, name AS series, price 
       FROM 'prices/*.parquet' 
-      WHERE name = '${item.name.replace(/'/g, "''")}' 
+      WHERE name IN (${names}) 
       ORDER BY date ASC
     `);
-        const formattedData = result.map(r => ({
+        const formattedData = mergeSeriesRows(result, series, sources).map(r => ({
             date: r.date,
-            price: Number(r.price),
+            price: r.price,
             dateShort: new Date(r.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }),
             fullDate: new Date(r.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
         }));
         dataCache.current.set(item.name, formattedData);
         return formattedData;
-    }, [runQuery]);
+    }, [runQuery, sources]);
 
     const buildChartData = useCallback((itemNames) => {
         const dateMap = new Map();
@@ -791,12 +795,19 @@ const PriceChartECharts = React.forwardRef(({ items = [], colors = [], hoveredIt
         if (colorAssignmentsRef.current.has(itemName)) {
             return colorAssignmentsRef.current.get(itemName);
         }
+        // Switching size keeps the color of the item it replaced
+        const previousName = items.find(i => i.name === itemName)?.previousName;
+        if (colorAssignmentsRef.current.has(previousName)) {
+            const inherited = colorAssignmentsRef.current.get(previousName);
+            colorAssignmentsRef.current.set(itemName, inherited);
+            return inherited;
+        }
         const colorIndex = nextColorIndexRef.current % colors.length;
         const color = colors[colorIndex]?.stroke || '#3B82F6';
         colorAssignmentsRef.current.set(itemName, color);
         nextColorIndexRef.current++;
         return color;
-    }, [colors]);
+    }, [colors, items]);
 
     // Calculate stats
     useEffect(() => {
@@ -856,6 +867,7 @@ const PriceChartECharts = React.forwardRef(({ items = [], colors = [], hoveredIt
                     showSymbol: true,
                     symbol: 'circle',
                     symbolSize: validMainPointsCount === 1 ? 10 : 4,
+                    showAllSymbol: validMainPointsCount === 1 || 'auto', // a lone point must be drawn
                     smooth: true,
                     animation: true, // Force animation
                     emphasis: {
@@ -1063,7 +1075,9 @@ const PriceChartECharts = React.forwardRef(({ items = [], colors = [], hoveredIt
     // Manual Option Management for 'replaceMerge'
     // We use this to ensure that adding/removing items animates correctly (new items grow in, removed items fade out)
     // and avoids "ghost" series or full re-renders.
+    const optionRef = useRef(option);
     useEffect(() => {
+        optionRef.current = option;
         const chart = echartsRef.current?.getEchartsInstance();
         if (chart && option) {
             chart.setOption(option, {
@@ -1324,7 +1338,9 @@ const PriceChartECharts = React.forwardRef(({ items = [], colors = [], hoveredIt
                     option={{}} // Controlled manually via useEffect
                     style={{ height: '100%', width: '100%' }}
                     onChartReady={(chart) => {
-                        chart.setOption(option, { replaceMerge: ['series'] });
+                        // The chart finishes initializing late; apply the newest option, not
+                        // the one from the render that mounted it (which may have no data yet)
+                        chart.setOption(optionRef.current, { replaceMerge: ['series'] });
 
                         // Register canvas click on zrender
                         chart.getZr().on('click', (params) => {

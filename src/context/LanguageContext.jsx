@@ -61,6 +61,12 @@ const UI_TRANSLATIONS = {
     selected: "Selected",
     latest: "Latest",
     viewDetails: "View Details",
+    size: "Size",
+    sizesCount: "{count} sizes",
+    sizeAlreadyAdded: "That size is already in your list",
+    stores: "Stores",
+    stale: "Stale",
+    lastUpdated: "Last updated",
     noItemsFound: 'No items found for "{query}"',
     
     // Empty State
@@ -149,6 +155,12 @@ const UI_TRANSLATIONS = {
     selected: "নির্বাচিত",
     latest: "সর্বশেষ",
     viewDetails: "বিস্তারিত দেখুন",
+    size: "সাইজ",
+    sizesCount: "{count}টি সাইজ",
+    sizeAlreadyAdded: "এই সাইজটি আগেই তালিকায় আছে",
+    stores: "দোকান",
+    stale: "পুরনো",
+    lastUpdated: "সর্বশেষ আপডেট",
     noItemsFound: '"{query}" এর জন্য কোনো পণ্য পাওয়া যায়নি',
     
     // Empty State

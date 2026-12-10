@@ -20,6 +20,7 @@ import Tooltip from './components/Tooltip';
 import { ChevronRight, Scale } from 'lucide-react';
 import clsx from 'clsx';
 import { getNormalizedPrice } from './utils/quantityUtils';
+import { loadCatalog, productToItem, variantToItem } from './utils/catalog';
 
 // Extended color palette for unlimited comparisons
 const COLORS = [
@@ -153,15 +154,16 @@ function App() {
     }
   };
 
-  // 1a. Fetch Product Catalog (Meta Index)
-  const [allItems, setAllItems] = useState([]);
+  // 1a. Fetch Product Catalog
+  const [catalog, setCatalog] = useState({ products: [], sources: {} });
   const [isMetaLoading, setIsMetaLoading] = useState(true);
+  // One entry per product, represented by its default size
+  const allItems = useMemo(() => catalog.products.map(productToItem), [catalog]);
 
   useEffect(() => {
-    fetch(`${DATA_BASE_URL}/data/meta.json`)
-      .then(res => res.json())
+    loadCatalog(DATA_BASE_URL)
       .then(data => {
-        setAllItems(data);
+        setCatalog(data);
         setIsMetaLoading(false);
       })
       .catch(err => {
@@ -233,6 +235,32 @@ function App() {
       return [...prev, ...filteredNewItems];
     });
   }, [getItemColor]);
+
+  // Swap a selected item for another size of the same product, keeping its place and color
+  const handleChangeVariant = useCallback((oldName, variantId) => {
+    const current = selectedItems.find(i => i.name === oldName);
+    const variant = current?.variants?.find(v => v.id === variantId);
+    if (!variant || variant.name === oldName) return;
+
+    if (selectedItems.some(i => i.name === variant.name)) {
+      toast.info(t('sizeAlreadyAdded'));
+      return;
+    }
+
+    const product = {
+      id: current.productId,
+      name: current.productName,
+      category: current.category,
+      image: current.image,
+      variants: current.variants
+    };
+    const next = { ...variantToItem(product, variant), previousName: oldName };
+
+    colorAssignmentsRef.current.set(next.name, getItemColor(oldName));
+    setSelectedItems(prev => prev.map(i => (i.name === oldName ? next : i)));
+    setSelectedDetailItemName(prev => (prev === oldName ? next.name : prev));
+    setHoveredItem(null);
+  }, [selectedItems, getItemColor, t]);
 
   // Handle suggestion select
   const handleSelectSuggestion = useCallback((query) => {
@@ -643,6 +671,7 @@ function App() {
               <PriceChart
                 ref={chartRef}
                 items={selectedItems}
+                sources={catalog.sources}
                 colors={COLORS}
                 hoveredItem={hoveredItem}
                 setHoveredItem={setHoveredItem}
@@ -764,6 +793,7 @@ function App() {
                   }}
                   selectedDateData={selectedDateData}
                   deletingItems={deletingItems}
+                  onChangeVariant={handleChangeVariant}
                 />
               </div>
             </div>
@@ -811,6 +841,8 @@ function App() {
                   item={selectedItems.find(i => i.name === selectedDetailItemName)}
                   stats={itemStats[selectedDetailItemName]}
                   normTargets={normTargets.enabled ? normTargets : null}
+                  sources={catalog.sources}
+                  onChangeVariant={handleChangeVariant}
                 />
               ) : selectedDateData ? (
                 <div 
@@ -885,6 +917,8 @@ function App() {
               item={selectedItems.find(i => i.name === selectedDetailItemName)}
               stats={itemStats[selectedDetailItemName]}
               normTargets={normTargets.enabled ? normTargets : null}
+              sources={catalog.sources}
+              onChangeVariant={handleChangeVariant}
             />
           )}
         </div>

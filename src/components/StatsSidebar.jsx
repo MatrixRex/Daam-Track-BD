@@ -3,9 +3,10 @@ import { getNormalizedPrice, getTargetUnitLabel, parseUnit } from '../utils/quan
 import clsx from 'clsx';
 import { TrendingUp, Trash2 } from 'lucide-react';
 import ProductImage from './ProductImage';
+import SizeSelect from './SizeSelect';
 import { useLanguage } from '../context/LanguageContext.jsx';
 
-export default function StatsSidebar({ items, stats, colors, normTargets, onHover, selectedItemName, onSelect, onRemove, selectedDateData, deletingItems = [] }) {
+export default function StatsSidebar({ items, stats, colors, normTargets, onHover, selectedItemName, onSelect, onRemove, selectedDateData, deletingItems = [], onChangeVariant }) {
     const { t, tProduct, tUnit, formatPrice } = useLanguage();
 
     if (items.length === 0) {
@@ -104,9 +105,17 @@ export default function StatsSidebar({ items, stats, colors, normTargets, onHove
                                     </span>
                                 )}
                                 
-                                <span className="text-[10px] font-bold text-muted-foreground">
-                                    / {tUnit(unitLabel)}
-                                </span>
+                                {item.variants?.length > 1 && !normTargets?.enabled ? (
+                                    <SizeSelect
+                                        item={item}
+                                        onChange={onChangeVariant}
+                                        className="text-[10px] font-bold py-0 px-1 max-w-[110px]"
+                                    />
+                                ) : (
+                                    <span className="text-[10px] font-bold text-muted-foreground">
+                                        / {tUnit(unitLabel)}
+                                    </span>
+                                )}
  
                                 {isComparisonMode && (
                                     <div className="flex items-center gap-1 text-[10px] font-bold shrink-0 ml-1 lg:hidden">

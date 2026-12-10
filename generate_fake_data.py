@@ -2,6 +2,7 @@ import pandas as pd
 import numpy as np
 import os
 import shutil
+import sys
 from datetime import datetime, timedelta
 import random
 
@@ -226,13 +227,10 @@ for y in years:
 
 print(f"Saved Year Partitions to: {PRICES_DIR}")
 
-# --- Save Meta JSON ---
-# Latest entry for each product (filter by the ACTIVE ones first? No, just last available data)
-# Use the last row for each product name
-meta_df = df.drop_duplicates(subset=['name'], keep='last')
-meta_df = meta_df[['name', 'category', 'unit', 'image', 'price']]
-meta_json_path = os.path.join(DATA_DIR, "meta.json")
-meta_df.to_json(meta_json_path, orient='records')
-print(f"Saved Meta JSON: {meta_json_path}")
+# --- Save Meta JSON + Catalog ---
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "scraper"))
+import catalog
+
+catalog.build(DATA_DIR)
 
 print("\nFake Data Generation Complete!")

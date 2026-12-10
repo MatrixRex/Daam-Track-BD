@@ -1,0 +1,16 @@
+{
+  "synonyms": {
+    "soybean": "soyabean",
+    "jira": "jeera",
+    "jirashail": "jeerashail",
+    "zirashail": "jeerashail",
+    "najirshail": "nazirshail",
+    "chilli": "chili"
+  },
+  "noise": ["fortified"],
+  "packaging": ["jar", "pouch", "poly", "pet", "bottle", "tetra", "box", "tin", "can", "refill"],
+  "merge_variants": [],
+  "merge_products": [],
+  "split": [],
+  "never_merge": []
+}
