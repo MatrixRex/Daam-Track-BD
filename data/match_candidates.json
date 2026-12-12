@@ -275,6 +275,16 @@
   "score": 1.0
  },
  {
+  "chaldal": "Rupchanda Fortified Soyabean Oil (poly) 1 ltr",
+  "shwapno": "Rupchanda Soyabean Oil 1Ltr.",
+  "score": 1.0
+ },
+ {
+  "chaldal": "Rupchanda Fortified Soyabean Oil Pet Bottle 1 ltr",
+  "shwapno": "Rupchanda Soyabean Oil 1Ltr.",
+  "score": 1.0
+ },
+ {
   "chaldal": "Savlon Twinkle Baby Wipes 120 pcs",
   "shwapno": "Savlon Twinkle Baby Wipes 120Pcs (Jar)",
   "score": 1.0
@@ -657,6 +667,11 @@
  {
   "chaldal": "Fogg Body spray Royal 120 ml",
   "shwapno": "Fogg Royal Fragrance Body Spray 120ml",
+  "score": 0.8
+ },
+ {
+  "chaldal": "Fortune Biryani Special Basmati Rice 1 kg",
+  "shwapno": "Fortune Basmati Biryani Rice 1kg",
   "score": 0.8
  },
  {
@@ -1347,6 +1362,16 @@
  {
   "chaldal": "Rok Disinfectant Bleaching Powder 500 gm",
   "shwapno": "Rok Bleaching Powder 500gm",
+  "score": 0.75
+ },
+ {
+  "chaldal": "Rok Lemon Liquid Dishwash 500 ml",
+  "shwapno": "Rok Dishwash Liquid 500ml",
+  "score": 0.75
+ },
+ {
+  "chaldal": "Rok Lemon Liquid Dishwash 500 ml",
+  "shwapno": "Rok Dishwash Liquid 500ml (Buy1 Get Scrubber Free)",
   "score": 0.75
  },
  {
