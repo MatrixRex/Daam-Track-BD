@@ -60,6 +60,11 @@
   "score": 1.0
  },
  {
+  "chaldal": "Coca-Cola Zero Can 250 ml",
+  "shwapno": "Coca Cola Zero 250ml (Pet)",
+  "score": 1.0
+ },
+ {
   "chaldal": "Dabur Gulabari Premium Rose Water 120 ml",
   "shwapno": "Dabur Gulabari Premium Rose Water 120ml (Buy1 Get1 Free)",
   "score": 1.0
@@ -72,6 +77,11 @@
  {
   "chaldal": "Dekko Egg Noodles 150 gm",
   "shwapno": "Dekko Egg Noodles 150(±)20gm (Buy3 Get1 Free)",
+  "score": 1.0
+ },
+ {
+  "chaldal": "Ecorganic Fortified Sunflower Oil Pet 5 ltr",
+  "shwapno": "Ecorganic Sunflower Oil 5Ltr.",
   "score": 1.0
  },
  {
@@ -92,6 +102,16 @@
  {
   "chaldal": "Fortune Rice Bran Oil (Jar) 5 ltr",
   "shwapno": "Fortune Rice Bran Oil 5Ltr. (Pet)",
+  "score": 1.0
+ },
+ {
+  "chaldal": "Foster Clark's Corn Flour 400 gm",
+  "shwapno": "Foster Clark's Corn Flour 400gm (Tin)",
+  "score": 1.0
+ },
+ {
+  "chaldal": "Foster Clark's Custard Powder Tin 300 gm",
+  "shwapno": "Foster Clark's Custard Powder 300gm",
   "score": 1.0
  },
  {
@@ -252,6 +272,11 @@
  {
   "chaldal": "Pusti Fortified Soyabean Oil (poly) 1 ltr",
   "shwapno": "Pusti Soyabean Oil 1Ltr.",
+  "score": 1.0
+ },
+ {
+  "chaldal": "Quaker Oats Poly 450 gm",
+  "shwapno": "Quaker Oats 450(±)50gm (Jar)",
   "score": 1.0
  },
  {
@@ -735,6 +760,11 @@
   "score": 0.8
  },
  {
+  "chaldal": "Foster Clark's Corn Flour Powder Tin 400 gm",
+  "shwapno": "Foster Clark's Corn Flour 400gm (Tin)",
+  "score": 0.8
+ },
+ {
   "chaldal": "Foster Clark's Culinary Essence Vanilla 28 ml",
   "shwapno": "Foster Clark's Vanilla Essence 28ml",
   "score": 0.8
@@ -802,6 +832,11 @@
  {
   "chaldal": "Iko Sugar Free Pumpkin Cookies 178 gm",
   "shwapno": "IKO Sugar Free Pumpkin 178gm",
+  "score": 0.8
+ },
+ {
+  "chaldal": "Jet Classic Detergent Powder Poly Pack 200 gm",
+  "shwapno": "Jet Classic Detergent Powder 200(±)20gm",
   "score": 0.8
  },
  {
@@ -1035,6 +1070,11 @@
   "score": 0.75
  },
  {
+  "chaldal": "ACI Pure Multifloral Honey 250 gm",
+  "shwapno": "ACI Pure Honey 250gm",
+  "score": 0.75
+ },
+ {
   "chaldal": "Aarong Dairy Pure Ghee 200 gm",
   "shwapno": "Aarong Dairy Ghee 200gm",
   "score": 0.75
@@ -1042,6 +1082,11 @@
  {
   "chaldal": "Aarong Dairy Pure Ghee 900 gm",
   "shwapno": "Aarong Dairy Ghee 900(±)100gm",
+  "score": 0.75
+ },
+ {
+  "chaldal": "Ahmed Chilli Sauce 340 gm",
+  "shwapno": "Ahmed Chili Sauce 340gm (L)",
   "score": 0.75
  },
  {
@@ -1067,6 +1112,11 @@
  {
   "chaldal": "Amore Gold (Condom) 3pcs",
   "shwapno": "Amore Luxury Condom Gold 3Pcs",
+  "score": 0.75
+ },
+ {
+  "chaldal": "Amul Dark Chocolate 35 gm",
+  "shwapno": "Amul Dark Chocolate 35gm India",
   "score": 0.75
  },
  {
@@ -1147,6 +1197,16 @@
  {
   "chaldal": "Chashi Aromatic Chinigura Rice 1 kg",
   "shwapno": "Chashi Chinigura Rice 1kg",
+  "score": 0.75
+ },
+ {
+  "chaldal": "Coca-Cola Zero Sugar 250 ml",
+  "shwapno": "Coca Cola Zero 250ml (Can)",
+  "score": 0.75
+ },
+ {
+  "chaldal": "Coca-Cola Zero Sugar 250 ml",
+  "shwapno": "Coca Cola Zero 250ml (Pet)",
   "score": 0.75
  },
  {
@@ -1297,6 +1357,11 @@
  {
   "chaldal": "Hosen Mushroom Choice Whole Can 425 gm",
   "shwapno": "Hosen Mushroom Whole 425gm",
+  "score": 0.75
+ },
+ {
+  "chaldal": "Jet Baby Liquid Detergent 1000 ml",
+  "shwapno": "Jet Detergent Liquid 1000ml",
   "score": 0.75
  },
  {
