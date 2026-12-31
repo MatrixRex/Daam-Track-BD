@@ -1,11 +1,11 @@
 {
  "chaldal": {
-  "lastAttempt": "2026-12-31",
+  "lastAttempt": "2027-01-01",
   "lastError": "SourceFailed: Chaldal API failed 15 categories in a row"
  },
  "shwapno": {
-  "lastAttempt": "2026-12-31",
-  "lastSuccess": "2026-12-31",
+  "lastAttempt": "2027-01-01",
+  "lastSuccess": "2027-01-01",
   "lastCount": 4165,
   "lastError": null
  }
